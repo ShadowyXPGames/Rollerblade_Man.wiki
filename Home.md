@@ -1,0 +1,1 @@
+Everyone who wants to contribute has to build the project in vs before uploading or else unity wont know what to do.
